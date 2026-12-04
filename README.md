@@ -103,6 +103,35 @@ Secure Azure network infrastructure, automated with Terraform. The architecture 
 
 </td>
 </tr>
+<tr>
+<td valign="top">
+
+#### ♻️ [CloudPurge](https://github.com/staticnoise404/cloud-purge)
+A local-only Azure resource cleanup simulation using synthetic inventory, conservative assessment rules, human approval, grace periods and an SQLite audit trail. **No Azure connection and no real deletion.**
+
+`Python` `CLI` `SQLite` `Approval workflow` `Safety-first automation`
+
+```mermaid
+flowchart LR
+    A(["Sample inventory"]) --> B["Assess"]
+    B --> C{"Human review"}
+    C -->|Approve| D["Grace period"]
+    C -->|Reject| E["Record rejection"]
+    D --> F["Re-check evidence"]
+    E --> G["Local audit"]
+    F --> G
+    classDef input fill:#10243a,stroke:#58a6ff,color:#e6edf3,stroke-width:2px
+    classDef decision fill:#302711,stroke:#d29922,color:#e6edf3,stroke-width:2px
+    classDef audit fill:#102b20,stroke:#3fb950,color:#e6edf3,stroke-width:2px
+    class A input
+    class B,C,D,F decision
+    class E,G audit
+```
+
+<p align="center"><strong>SIMULATION ONLY · NO AZURE CONNECTION · NO DELETE EXECUTOR</strong></p>
+
+</td>
+</tr>
 </table>
 
 ---
