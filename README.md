@@ -93,6 +93,14 @@ Secure Azure network infrastructure, automated with Terraform. The architecture 
 
 `Terraform` `Azure` `Hub-Spoke` `Azure Firewall` `Private Endpoints` `WAF`
 
+<p align="center">
+  <img src="assets/architecture.svg" alt="Sentinel Grid architecture: hub-spoke network with Application Gateway WAF, Azure Firewall, Bastion, private VMs, Private Endpoint to Key Vault, monitoring and policy" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="assets/terminal.svg" alt="Animated terminal: terraform init, security scan, plan and apply for Sentinel Grid" width="85%"/>
+</p>
+
 </td>
 </tr>
 </table>
