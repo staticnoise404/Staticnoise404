@@ -46,9 +46,69 @@ Every change is code-reviewed, tested, scanned and approved before it touches Az
 
 ➡️ **See the real workflows:** [`terraform.yml`](https://github.com/staticnoise404/sentinel-grid/blob/main/.github/workflows/terraform.yml) · [`drift.yml`](https://github.com/staticnoise404/sentinel-grid/blob/main/.github/workflows/drift.yml)
 
-<p align="center">
-  <img src="assets/pipeline.svg" alt="Animated CI/CD pipeline: trigger, validate, security gate, plan, deploy to dev, approval, deploy to prod, operate" width="100%"/>
-</p>
+```mermaid
+flowchart LR
+    subgraph T["⚡ Trigger"]
+        direction TB
+        PR([🔀 Pull request])
+        PUSH([👨‍💻 Push to main])
+    end
+
+    subgraph CI["🧪 Build & validate"]
+        direction TB
+        INIT["terraform init<br/><sub>🔒 remote state · Azure Blob</sub>"]
+        FMT["terraform fmt<br/>+ validate"]
+        INIT --> FMT
+    end
+
+    subgraph SEC["🔐 Security gate · parallel"]
+        direction TB
+        TFLINT[TFLint]
+        TFSEC[tfsec]
+        TRIVY[Trivy]
+        CHECKOV[Checkov]
+    end
+
+    subgraph PL["📋 Plan"]
+        direction TB
+        PLAN["terraform plan<br/><sub>saved as artifact</sub>"]
+        PRC["💬 plan posted<br/>to the PR"]
+        PLAN --> PRC
+    end
+
+    subgraph CD["🚀 Deploy"]
+        direction TB
+        DEV["☁️ Apply → Dev<br/><sub>automatic</sub>"]
+        GATE{"✅ Approval"}
+        PROD["☁️ Apply → Prod<br/><sub>same saved plan</sub>"]
+        DEV --> GATE --> PROD
+    end
+
+    subgraph OPS["📈 Operate"]
+        direction TB
+        MON["Azure Monitor<br/>+ Log Analytics"]
+        CRON(["⏰ Nightly"])
+        DRIFT["🔍 Drift detection"]
+        ALERT["🔔 GitHub issue<br/><sub>auto-opened</sub>"]
+        CRON --> DRIFT --> ALERT
+    end
+
+    KV[("🔑 Key Vault")]
+
+    T ==> CI ==> SEC ==> PL ==> CD ==> OPS
+    KV -. secrets at runtime .-> CD
+
+    classDef trigger fill:#24292e,color:#fff,stroke:#fff
+    classDef sec fill:#7B42BC,color:#fff,stroke:#5a2d91
+    classDef deploy fill:#0078D4,color:#fff,stroke:#005a9e
+    classDef gate fill:#f0ad4e,color:#000,stroke:#c98a2e
+    classDef ops fill:#2ea043,color:#fff,stroke:#1f7a30
+    class PR,PUSH,CRON trigger
+    class TFLINT,TFSEC,TRIVY,CHECKOV sec
+    class DEV,PROD deploy
+    class GATE gate
+    class MON,DRIFT,ALERT ops
+```
 
 | Stage | What's automated |
 |---|---|
