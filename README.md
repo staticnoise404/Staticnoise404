@@ -1,17 +1,22 @@
-<!-- ===== HEADER ===== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B42BC,100:0078D4&height=190&section=header&text=Rishi%20Raj%20Yadav&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Azure%20Cloud%20%26%20DevOps%20Engineer&descAlignY=58&descSize=18"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B42BC,100:0078D4&height=190&section=header&text=Rishi%20Raj%20Yadav&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Azure%20Cloud%20%26%20DevOps%20Engineer&descAlignY=58&descSize=18" alt="Rishi Raj Yadav — Azure Cloud and DevOps Engineer" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0078D4&center=true&vCenter=true&width=650&lines=%24+terraform+apply+%F0%9F%9A%80;Azure+infrastructure+as+code;Secure+by+design+%F0%9F%94%90;Validate+before+you+deploy+%E2%9C%85;If+it's+done+twice%2C+I+automate+it+%E2%9A%99%EF%B8%8F" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0078D4&center=true&vCenter=true&width=650&lines=Azure+Infrastructure+as+Code;Terraform+%7C+Azure+DevOps+%7C+CI%2FCD;Secure+by+Design+%F0%9F%94%90;Validate+Before+You+Deploy+%E2%9C%85;If+it's+done+twice%2C+I+automate+it" alt="Azure infrastructure as code, Terraform, Azure DevOps and CI/CD" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rishi-yadav-639802343"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:rajyadavbit@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/staticnoise404"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=staticnoise404&style=for-the-badge&color=7B42BC&label=PROFILE+VIEWS"/>
+  <a href="https://www.linkedin.com/in/rishi-yadav-639802343">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:rajyadavbit@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/staticnoise404">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=staticnoise404&style=for-the-badge&color=7B42BC&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 ---
@@ -19,197 +24,158 @@
 ### `$ whoami`
 
 ```yaml
-name:        Rishi Raj Yadav
-role:        Azure Cloud & DevOps Engineer
-cloud:       Microsoft Azure
-iac:         Terraform
-ci_cd:       Azure DevOps YAML pipelines
-focus:       [secure networking, private connectivity, governance, automation]
-currently:   building Sentinel Grid, secure Azure infrastructure automation
-open_to:     Azure Cloud / DevOps Engineer roles
-motto:       "If it's not in code, it doesn't exist."
+name:       Rishi Raj Yadav
+role:       Azure Cloud & DevOps Engineer
+cloud:      Microsoft Azure
+iac:        Terraform
+ci_cd:      Azure DevOps YAML pipelines
+focus:      Secure networking, automation, governance
+project:    Sentinel Grid
+goal:       Build reliable and secure cloud infrastructure
+motto:      "If it's not in code, it doesn't exist."
 ```
 
 ### 🚀 About me
 
-- ☁️ I build and manage **Microsoft Azure** cloud infrastructure
-- 🏗️ I write infrastructure as code in **Terraform**: modular, repeatable and version-controlled
-- ⚙️ I build CI/CD with **Azure DevOps YAML pipelines** that validate every change before it's deployed
-- 🔐 I design for security: private connectivity, network segmentation, identity and governance
-- 🖥️ I work across Linux and Windows servers, Azure networking and infrastructure automation
+- ☁️ Focused on Microsoft Azure cloud infrastructure and cloud engineering.
+- 🏗️ Building Infrastructure as Code solutions using **Terraform**.
+- ⚙️ Practising CI/CD automation with **Azure DevOps YAML pipelines**.
+- 🔐 Exploring secure networking, private connectivity, identity and governance.
+- 🖥️ Working with Linux, Windows, Git and infrastructure automation.
+- 🌱 Developing **Sentinel Grid**, a hands-on Azure secure infrastructure automation project.
 
 ---
 
-### ⚙️ How I ship infrastructure
+### ⚙️ How I approach infrastructure delivery
 
-Every change is code-reviewed, tested, scanned and approved before it touches Azure. The pipeline does the work; I just open a pull request.
+I believe infrastructure changes should be version-controlled, validated and reviewed before deployment.
 
-➡️ **See the real workflows:** [`terraform.yml`](https://github.com/staticnoise404/sentinel-grid/blob/main/.github/workflows/terraform.yml) · [`drift.yml`](https://github.com/staticnoise404/sentinel-grid/blob/main/.github/workflows/drift.yml)
+My current Sentinel Grid GitHub Actions workflow focuses on Terraform formatting, validation and repository security-baseline checks.
 
-```mermaid
-flowchart LR
-    subgraph T["⚡ Trigger"]
-        direction TB
-        PR([🔀 Pull request])
-        PUSH([👨‍💻 Push to main])
-    end
-
-    subgraph CI["🧪 Build & validate"]
-        direction TB
-        INIT["terraform init<br/><sub>🔒 remote state · Azure Blob</sub>"]
-        FMT["terraform fmt<br/>+ validate"]
-        INIT --> FMT
-    end
-
-    subgraph SEC["🔐 Security gate · parallel"]
-        direction TB
-        TFLINT[TFLint]
-        TFSEC[tfsec]
-        TRIVY[Trivy]
-        CHECKOV[Checkov]
-    end
-
-    subgraph PL["📋 Plan"]
-        direction TB
-        PLAN["terraform plan<br/><sub>saved as artifact</sub>"]
-        PRC["💬 plan posted<br/>to the PR"]
-        PLAN --> PRC
-    end
-
-    subgraph CD["🚀 Deploy"]
-        direction TB
-        DEV["☁️ Apply → Dev<br/><sub>automatic</sub>"]
-        GATE{"✅ Approval"}
-        PROD["☁️ Apply → Prod<br/><sub>same saved plan</sub>"]
-        DEV --> GATE --> PROD
-    end
-
-    subgraph OPS["📈 Operate"]
-        direction TB
-        MON["Azure Monitor<br/>+ Log Analytics"]
-        CRON(["⏰ Nightly"])
-        DRIFT["🔍 Drift detection"]
-        ALERT["🔔 GitHub issue<br/><sub>auto-opened</sub>"]
-        CRON --> DRIFT --> ALERT
-    end
-
-    KV[("🔑 Key Vault")]
-
-    T ==> CI ==> SEC ==> PL ==> CD ==> OPS
-    KV -. secrets at runtime .-> CD
-
-    classDef trigger fill:#24292e,color:#fff,stroke:#fff
-    classDef sec fill:#7B42BC,color:#fff,stroke:#5a2d91
-    classDef deploy fill:#0078D4,color:#fff,stroke:#005a9e
-    classDef gate fill:#f0ad4e,color:#000,stroke:#c98a2e
-    classDef ops fill:#2ea043,color:#fff,stroke:#1f7a30
-    class PR,PUSH,CRON trigger
-    class TFLINT,TFSEC,TRIVY,CHECKOV sec
-    class DEV,PROD deploy
-    class GATE gate
-    class MON,DRIFT,ALERT ops
+```text
+Developer
+    │
+    ▼
+Git Repository
+    │
+    ▼
+Pull Request / Push
+    │
+    ▼
+Terraform Format & Validation
+    │
+    ▼
+Repository Security Checks
+    │
+    ▼
+Review and Next Implementation Step
 ```
 
-| Stage | What's automated |
-|---|---|
-| ⚡ **Trigger** | Pull requests and pushes start the pipeline, and a nightly run checks for drift |
-| 🧪 **CI** | Formatting, syntax and provider checks run on every commit, with state locked in Azure Blob |
-| 🔐 **Security gate** | Four scanners run in parallel; the build fails on any high-severity finding |
-| 📋 **Plan** | The plan is saved and reused at apply time, so what's reviewed is exactly what's deployed |
-| 🚀 **Deploy** | Dev deploys automatically; Prod deploys only after a manual approval |
-| 🔑 **Secrets** | Pulled from Key Vault at runtime and never stored in code |
-| 📈 **Operate** | Monitoring after the deploy, plus a nightly drift check that opens a GitHub issue when someone changes something by hand in the portal |
+**Current workflow:** [terraform.yml](https://github.com/staticnoise404/sentinel-grid/blob/main/.github/workflows/terraform.yml)
+
+*The workflow currently validates Terraform configuration. Azure deployment, production approval and drift detection are future project milestones.*
 
 ---
 
-### 🧰 Tech stack
+### 🧰 Tech stack & learning focus
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=azure,terraform,linux,ubuntu,windows,bash,powershell,git,github,vscode&perline=10" />
+  <img src="https://skillicons.dev/icons?i=azure,terraform,linux,ubuntu,windows,bash,powershell,git,github,vscode&perline=10" alt="Azure, Terraform, Linux, Windows, Bash, PowerShell, Git, GitHub and VS Code" />
 </p>
 
 | Area | Technologies |
 |---|---|
-| **Cloud** | ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) |
-| **Infrastructure as code** | ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) |
-| **CI/CD** | ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white) ![YAML](https://img.shields.io/badge/YAML_Pipelines-CB171E?style=flat-square&logo=yaml&logoColor=white) |
-| **Azure networking** | VNets · Subnets · NSGs · VNet Peering · Private Endpoints |
-| **Azure security** | Key Vault · Managed Identity · Azure Firewall · Azure Policy · Bastion |
-| **Compute & infrastructure** | Linux VMs · Windows VMs · Application Gateway · Load Balancer |
-| **Monitoring** | Azure Monitor · Log Analytics |
-| **Operating systems** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white) |
-| **Scripting & version control** | ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+| **Cloud** | Microsoft Azure |
+| **Infrastructure as Code** | Terraform |
+| **CI/CD** | Azure DevOps, YAML pipelines, GitHub Actions |
+| **Azure Networking** | VNets, Subnets, NSGs, VNet Peering, Route Tables, Private Endpoints |
+| **Azure Security** | Key Vault, Managed Identity, Azure Firewall, Azure Policy, Bastion |
+| **Compute** | Linux VMs, Windows VMs |
+| **Load Balancing** | Azure Load Balancer, Application Gateway, WAF |
+| **Monitoring** | Azure Monitor, Log Analytics |
+| **Operating Systems** | Linux, Windows Server |
+| **Scripting & Version Control** | Bash, PowerShell, Git, GitHub |
 
 ---
 
 ### 🏗️ Featured projects
 
-<table>
-<tr>
-<td colspan="2" valign="top">
+#### 🛡️ [Sentinel Grid](https://github.com/staticnoise404/sentinel-grid) · In Progress
 
-#### 🛡️ [Sentinel Grid](https://github.com/staticnoise404/sentinel-grid) &nbsp; ![In Progress](https://img.shields.io/badge/status-in_progress-f0ad4e?style=flat-square)
-Secure Azure network infrastructure, automated with Terraform. The architecture uses **hub-spoke networking**, Linux and Windows VMs, **Azure Firewall**, **Private Endpoints**, **WAF**, monitoring and governance.
+Secure Azure network infrastructure automation using Terraform.
 
-`Terraform` `Azure` `Hub-Spoke` `Azure Firewall` `Private Endpoints` `WAF`
+**Target architecture includes:**
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+- Hub-and-spoke network design
+- Linux and Windows virtual machines
+- Azure Firewall and network security
+- Private Endpoints and Private DNS
+- Application Gateway with WAF
+- Monitoring and governance
 
-#### 📦 [Terraform RG Addition](https://github.com/staticnoise404/terraform-RG-addition) &nbsp; ![Complete](https://img.shields.io/badge/status-complete-2ea043?style=flat-square)
-Provisions Azure Resource Groups with Terraform, using variables so the setup can be reused across environments.
+`Terraform` `Azure` `Networking` `Security` `Infrastructure as Code`
+
+#### 📦 [Terraform RG Addition](https://github.com/staticnoise404/terraform-RG-addition)
+
+Terraform practice project for provisioning Azure Resource Groups using reusable configuration and variables.
 
 `Terraform` `Azure` `Resource Groups`
 
-</td>
-<td width="50%" valign="top">
+#### 🔁 [CI/CD Pipeline Practice](https://github.com/staticnoise404/CICD_pipeline_Practice_22)
 
-#### 🔁 [CI/CD Pipeline](https://github.com/staticnoise404/CICD_pipeline_Practice_22) &nbsp; ![Complete](https://img.shields.io/badge/status-complete-2ea043?style=flat-square)
-An automated CI/CD pipeline for Terraform that runs init, validate and plan on every change before it reaches Azure.
+Hands-on practice with CI/CD concepts and Terraform pipeline automation.
 
 `Terraform` `CI/CD` `YAML`
 
-</td>
-</tr>
-</table>
+---
+
+### 🗺️ Sentinel Grid — target architecture
+
+```mermaid
+flowchart TD
+    A[Developer] --> B[Git Repository]
+    B --> C[Pull Request]
+    C --> D[Terraform Validation]
+    D --> E[Security Checks]
+    E --> F[Terraform Plan]
+    F --> G[Development Environment]
+    G --> H{Production Approval}
+    H -->|Approved| I[Azure Production]
+    H -->|Rejected| J[Stop Deployment]
+    I --> K[Monitoring & Governance]
+```
+
+<sub>Target architecture — stages are implemented progressively as the project develops.</sub>
 
 ---
 
 ### 🧭 Engineering approach
 
-| | |
+| Principle | Approach |
 |---|---|
-| 🏗️ **Infrastructure as code** | Every resource is defined in Terraform, so it can be rebuilt the same way every time |
-| 🔐 **Security first** | Network controls, managed identities and private connectivity from day one |
-| ⚙️ **Automation** | No repeated manual work: if it's done twice, it gets automated |
-| ✅ **Controlled deployments** | Validate, scan and plan before anything is applied |
-| 📝 **Documentation** | Architecture and design decisions are written down in each repo |
+| 🏗️ **Infrastructure as Code** | Use Terraform to define repeatable infrastructure. |
+| 🔐 **Security First** | Design with network controls, identity and secure connectivity. |
+| ⚙️ **Automation** | Reduce repetitive manual infrastructure work. |
+| ✅ **Controlled Changes** | Validate and review changes before applying them. |
+| 📝 **Documentation** | Record architecture and implementation decisions. |
 
 ---
 
 ### 📊 GitHub activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=staticnoise404&show_icons=true&hide_border=true&count_private=true&theme=tokyonight"/>
-  <img height="170" src="https://streak-stats.demolab.com?user=staticnoise404&hide_border=true&theme=tokyonight"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=staticnoise404&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub statistics" />
+  <img height="170" src="https://streak-stats.demolab.com?user=staticnoise404&hide_border=true&theme=tokyonight" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=staticnoise404&theme=tokyo-night&hide_border=true&area=true"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=staticnoise404&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
 </p>
 
-<!-- Snake animation: needs .github/workflows/snake.yml in this repo -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/staticnoise404/staticnoise404/output/github-contribution-grid-snake-dark.svg"/>
-    <img alt="snake eating contributions" src="https://raw.githubusercontent.com/staticnoise404/staticnoise404/output/github-contribution-grid-snake.svg"/>
-  </picture>
+  <i>Building secure cloud infrastructure · Automating with code · Learning by engineering</i>
 </p>
 
-<p align="center"><i>Building secure cloud infrastructure · Automating with code · Learning by engineering</i></p>
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,100:7B42BC&height=110&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,100:7B42BC&height=110&section=footer" alt="" />
 </p>
