@@ -111,22 +111,9 @@ A local-only Azure resource cleanup simulation using synthetic inventory, conser
 
 `Python` `CLI` `SQLite` `Approval workflow` `Safety-first automation`
 
-```mermaid
-flowchart LR
-    A(["Sample inventory"]) --> B["Assess"]
-    B --> C{"Human review"}
-    C -->|Approve| D["Grace period"]
-    C -->|Reject| E["Record rejection"]
-    D --> F["Re-check evidence"]
-    E --> G["Local audit"]
-    F --> G
-    classDef input fill:#10243a,stroke:#58a6ff,color:#e6edf3,stroke-width:2px
-    classDef decision fill:#302711,stroke:#d29922,color:#e6edf3,stroke-width:2px
-    classDef audit fill:#102b20,stroke:#3fb950,color:#e6edf3,stroke-width:2px
-    class A input
-    class B,C,D,F decision
-    class E,G audit
-```
+<p align="center">
+  <img src="https://raw.githubusercontent.com/staticnoise404/cloud-purge/main/assets/cloudpurge-workflow.svg" alt="CloudPurge animated workflow: synthetic inventory, conservative assessment, human approval, grace period, evidence re-check and local audit history" width="100%"/>
+</p>
 
 <p align="center"><strong>SIMULATION ONLY · NO AZURE CONNECTION · NO DELETE EXECUTOR</strong></p>
 
