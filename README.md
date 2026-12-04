@@ -86,30 +86,12 @@ Every change is code-reviewed, tested, scanned and approved before it touches Az
 
 <table>
 <tr>
-<td colspan="2" valign="top">
+<td valign="top">
 
 #### 🛡️ [Sentinel Grid](https://github.com/staticnoise404/sentinel-grid) &nbsp; ![In Progress](https://img.shields.io/badge/status-in_progress-f0ad4e?style=flat-square)
 Secure Azure network infrastructure, automated with Terraform. The architecture uses **hub-spoke networking**, Linux and Windows VMs, **Azure Firewall**, **Private Endpoints**, **WAF**, monitoring and governance.
 
 `Terraform` `Azure` `Hub-Spoke` `Azure Firewall` `Private Endpoints` `WAF`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 📦 [Terraform RG Addition](https://github.com/staticnoise404/terraform-RG-addition) &nbsp; ![Complete](https://img.shields.io/badge/status-complete-2ea043?style=flat-square)
-Provisions Azure Resource Groups with Terraform, using variables so the setup can be reused across environments.
-
-`Terraform` `Azure` `Resource Groups`
-
-</td>
-<td width="50%" valign="top">
-
-#### 🔁 [CI/CD Pipeline](https://github.com/staticnoise404/CICD_pipeline_Practice_22) &nbsp; ![Complete](https://img.shields.io/badge/status-complete-2ea043?style=flat-square)
-An automated CI/CD pipeline for Terraform that runs init, validate and plan on every change before it reaches Azure.
-
-`Terraform` `CI/CD` `YAML`
 
 </td>
 </tr>
