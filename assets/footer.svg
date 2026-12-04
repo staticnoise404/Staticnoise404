@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="footer wave">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#7B42BC"/><stop offset="1" stop-color="#0078D4"/>
+</linearGradient></defs>
+<style>
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-1200px)}}
+@keyframes scroll2{from{transform:translateX(-1200px)}to{transform:translateX(0)}}
+.w1{animation:scroll 16s linear infinite}
+.w2{animation:scroll2 22s linear infinite}
+</style>
+<g class="w2"><path d="M0,120 L0,40 Q75.0,28 150,40 Q225.0,52 300,40 Q375.0,28 450,40 Q525.0,52 600,40 Q675.0,28 750,40 Q825.0,52 900,40 Q975.0,28 1050,40 Q1125.0,52 1200,40 Q1275.0,28 1350,40 Q1425.0,52 1500,40 Q1575.0,28 1650,40 Q1725.0,52 1800,40 Q1875.0,28 1950,40 Q2025.0,52 2100,40 Q2175.0,28 2250,40 Q2325.0,52 2400,40 L2400,120 Z" fill="url(#g)" fill-opacity=".45"/></g>
+<g class="w1"><path d="M0,120 L0,55 Q100.0,45 200,55 Q300.0,65 400,55 Q500.0,45 600,55 Q700.0,65 800,55 Q900.0,45 1000,55 Q1100.0,65 1200,55 Q1300.0,45 1400,55 Q1500.0,65 1600,55 Q1700.0,45 1800,55 Q1900.0,65 2000,55 Q2100.0,45 2200,55 Q2300.0,65 2400,55 L2400,120 Z" fill="url(#g)"/></g>
+</svg>
