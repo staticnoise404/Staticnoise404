@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Rishi Raj Yadav, Azure Cloud and DevOps Engineer">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#7B42BC"/><stop offset="1" stop-color="#0078D4"/>
+</linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#0078D4"/><stop offset="1" stop-color="#7B42BC"/>
+</linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+  <path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity=".07" stroke-width="1"/>
+</pattern>
+</defs>
+<style>
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-1200px)}}
+@keyframes scroll2{from{transform:translateX(-1200px)}to{transform:translateX(0)}}
+.w1{animation:scroll 14s linear infinite}
+.w2{animation:scroll2 20s linear infinite}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.name{animation:rise 1s ease-out both}
+.sub{animation:rise 1s ease-out .4s both}
+.tags{animation:rise 1s ease-out .8s both}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.cur{animation:blink 1s step-end infinite}
+@keyframes drift{0%{transform:translateY(0)}50%{transform:translateY(-8px)}100%{transform:translateY(0)}}
+.dot{animation:drift 4s ease-in-out infinite}
+</style>
+<mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="230">
+  <rect width="1200" height="230" fill="#fff"/>
+  <g class="w1"><path d="M0,200 Q100.0,190 200,200 Q300.0,210 400,200 Q500.0,190 600,200 Q700.0,210 800,200 Q900.0,190 1000,200 Q1100.0,210 1200,200 Q1300.0,190 1400,200 Q1500.0,210 1600,200 Q1700.0,190 1800,200 Q1900.0,210 2000,200 Q2100.0,190 2200,200 Q2300.0,210 2400,200 L2400,230 L0,230 Z" fill="#000"/></g>
+</mask>
+<g mask="url(#m)">
+<rect width="1200" height="230" fill="url(#g)"/>
+<rect width="1200" height="230" fill="url(#grid)"/>
+<g class="dot" opacity=".5">
+  <circle cx="110" cy="60" r="3" fill="#fff"/><circle cx="1080" cy="48" r="2.5" fill="#fff"/>
+  <circle cx="980" cy="120" r="2" fill="#fff"/><circle cx="210" cy="140" r="2" fill="#fff"/>
+</g>
+<g class="w2"><path d="M0,190 Q75.0,178 150,190 Q225.0,202 300,190 Q375.0,178 450,190 Q525.0,202 600,190 Q675.0,178 750,190 Q825.0,202 900,190 Q975.0,178 1050,190 Q1125.0,202 1200,190 Q1275.0,178 1350,190 Q1425.0,202 1500,190 Q1575.0,178 1650,190 Q1725.0,202 1800,190 Q1875.0,178 1950,190 Q2025.0,202 2100,190 Q2175.0,178 2250,190 Q2325.0,202 2400,190 L2400,230 L0,230 Z" fill="#ffffff" fill-opacity=".18"/></g>
+</g>
+<g text-anchor="middle">
+  <text class="name" x="600.0" y="86" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="50" font-weight="800" fill="#fff" letter-spacing="1">Rishi Raj Yadav</text>
+  <text class="sub" x="600.0" y="124" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="20" fill="#e6edf3">
+    <tspan fill="#c9b6ff">$</tspan> Azure Cloud &amp; DevOps Engineer<tspan class="cur" fill="#fff">▍</tspan>
+  </text>
+  <text class="tags" x="600.0" y="158" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#ffffff" fill-opacity=".85" letter-spacing="2">TERRAFORM  ·  AZURE DEVOPS  ·  CI/CD  ·  SECURE NETWORKING</text>
+</g>
+</svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="footer wave">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#7B42BC"/><stop offset="1" stop-color="#0078D4"/>
+</linearGradient></defs>
+<style>
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-1200px)}}
+@keyframes scroll2{from{transform:translateX(-1200px)}to{transform:translateX(0)}}
+.w1{animation:scroll 16s linear infinite}
+.w2{animation:scroll2 22s linear infinite}
+</style>
+<g class="w2"><path d="M0,120 L0,40 Q75.0,28 150,40 Q225.0,52 300,40 Q375.0,28 450,40 Q525.0,52 600,40 Q675.0,28 750,40 Q825.0,52 900,40 Q975.0,28 1050,40 Q1125.0,52 1200,40 Q1275.0,28 1350,40 Q1425.0,52 1500,40 Q1575.0,28 1650,40 Q1725.0,52 1800,40 Q1875.0,28 1950,40 Q2025.0,52 2100,40 Q2175.0,28 2250,40 Q2325.0,52 2400,40 L2400,120 Z" fill="url(#g)" fill-opacity=".45"/></g>
+<g class="w1"><path d="M0,120 L0,55 Q100.0,45 200,55 Q300.0,65 400,55 Q500.0,45 600,55 Q700.0,65 800,55 Q900.0,45 1000,55 Q1100.0,65 1200,55 Q1300.0,45 1400,55 Q1500.0,65 1600,55 Q1700.0,45 1800,55 Q1900.0,65 2000,55 Q2100.0,45 2200,55 Q2300.0,65 2400,55 L2400,120 Z" fill="url(#g)"/></g>
+</svg>
