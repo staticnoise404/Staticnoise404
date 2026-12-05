@@ -107,15 +107,15 @@ Secure Azure network infrastructure, automated with Terraform. The architecture 
 <td valign="top">
 
 #### ♻️ [CloudPurge](https://github.com/staticnoise404/cloud-purge)
-A local-only Azure resource cleanup simulation using synthetic inventory, conservative assessment rules, human approval, grace periods and an SQLite audit trail. **No Azure connection and no real deletion.**
+Finds **unused Azure resources** (orphaned disks, public IPs, NICs) and removes them, but only after a **human approval**, a **grace period** and a final **evidence re-check**. Runs daily as an **Azure Automation** runbook with a **managed identity** (no secrets), deployed with **Terraform** through an **Azure DevOps** pipeline, and writes every outcome to an audit log.
 
-`Python` `CLI` `SQLite` `Approval workflow` `Safety-first automation`
+`Azure Automation` `PowerShell` `Terraform` `Managed Identity` `Azure DevOps` `Cost optimization`
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/staticnoise404/cloud-purge/main/assets/cloudpurge-workflow.svg" alt="CloudPurge animated workflow: synthetic inventory, conservative assessment, human approval, grace period, evidence re-check and local audit history" width="100%"/>
+  <img src="https://raw.githubusercontent.com/staticnoise404/cloud-purge/main/assets/cloudpurge-workflow.svg" alt="CloudPurge animated workflow: daily Azure scan, unused rules, protection check, human approval, grace period, evidence re-check, delete and audit log" width="100%"/>
 </p>
 
-<p align="center"><strong>SIMULATION ONLY · NO AZURE CONNECTION · NO DELETE EXECUTOR</strong></p>
+<p align="center"><strong>REPORT MODE BY DEFAULT · NO APPROVAL, NO DELETION · EVERY OUTCOME AUDITED</strong></p>
 
 </td>
 </tr>
